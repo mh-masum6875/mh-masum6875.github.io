@@ -513,7 +513,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <a class="top" id="up" href="#top" aria-label="Back to top">↑</a>
 <script>
 (function(){try{
-var links=[].slice.call(document.querySelectorAll('#menu a'));
+var links=[].slice.call(document.querySelectorAll('#menu a')).filter(function(a){
+  return (a.getAttribute('href')||'').charAt(0)==='#';  // the Blog link points off-site
+});
 var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
 var up=document.getElementById('up');
 function on(){var y=window.scrollY+110,cur=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});
