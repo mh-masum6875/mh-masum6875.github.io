@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="B1rDBY5iKrbjTB8G4hetNb5K8bocBC1Rum9hT_1gCEc">
+<title>Projects | Maidul Hasan Masum</title>
+<meta name="description" content="Case pages for my computer vision work: production video analytics, LightYolo-SSO detectors for sensor nodes, the CV Test Bench demo app and two mobile projects.">
+<meta property="og:title" content="Projects | Maidul Hasan Masum">
+<meta property="og:description" content="Case pages for my computer vision work: production video analytics, LightYolo-SSO detectors for sensor nodes, the CV Test Bench demo app and two mobile projects.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maidul Hasan Masum">
+<meta property="og:url" content="https://mhmasum.dev/projects/">
+<meta property="og:image" content="https://mhmasum.dev/social-card.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maidul Hasan Masum, computer vision and edge AI engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Projects | Maidul Hasan Masum">
+<meta name="twitter:description" content="Case pages for my computer vision work: production video analytics, LightYolo-SSO detectors for sensor nodes, the CV Test Bench demo app and two mobile projects.">
+<meta name="twitter:image" content="https://mhmasum.dev/social-card.png">
+<meta name="twitter:image:alt" content="Maidul Hasan Masum, computer vision and edge AI engineer">
+<link rel="canonical" href="https://mhmasum.dev/projects/">
+<link rel="alternate" type="application/atom+xml" title="Vision Field Notes" href="https://blog.mhmasum.dev/feed.xml">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230f766e'/%3E%3Ctext x='50' y='67' font-size='54' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='white'%3EM%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mhmasum.dev/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://mhmasum.dev/projects/"}]}</script>
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="/assets/site.css">
+<script data-goatcounter="https://mhmasum6875.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/">Maidul Hasan Masum</a>
+  <nav aria-label="Main"><a href="/projects/" aria-current="page">Projects</a><a href="/open-source/">Open source</a><a href="/research/">Research</a><a href="/writing/">Writing</a><a href="/hire/">Hire me</a></nav>
+  <button class="theme" id="theme" type="button" aria-label="Switch colour theme" title="Switch colour theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</div></header>
+<main id="main"><div class="wrap">
+<div class="pagehead"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Projects</span></nav><h1>Projects</h1><p class="lede">What I built, why, with what, and what came out of it. Where numbers are not mine to share or not final, I say so.</p></div>
+<nav class="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#graymatics">Video analytics at Graymatics</a></li><li><a href="#lightyolo-sso">LightYolo-SSO</a></li><li><a href="#adaptive-lightyolo-sso">Adaptive LightYolo-SSO</a></li><li><a href="#cv-test-bench">CV Test Bench</a></li><li><a href="#metatracker">MetaTr@cker</a></li><li><a href="#bluetooth-robot">Bluetooth Robot Controller</a></li></ul></nav><section class="case" id="graymatics">
+<h2>Video analytics at Graymatics</h2><p class="sub2">Sep 2023 to present. Commercial products, Singapore</p>
+<dl class="casedl">
+<div><dt>The problem</dt><dd>Clients want to know what is happening on their cameras: how many vehicles passed, whether someone is missing protective gear, whether sorted waste is the right kind. The answer has to come from live feeds, with low delay, every day.</dd></div>
+<div><dt>What I built</dt><dd>I design, train and deploy the models behind products for waste, traffic, retail, safety and security. That includes vehicle counting by lane and region with queue and speed estimates, shoplifting detection and people counting, hairnet and PPE checks, waste classification with weight estimates from calibrated pixels, multi-object tracking (SORT, ByteTrack) and video summaries. They run as low-latency pipelines in containers on AWS.</dd></div>
+<div><dt>Stack</dt><dd><div class="tags"><span class="tag">PyTorch</span><span class="tag">TensorRT</span><span class="tag">ONNX</span><span class="tag">Triton</span><span class="tag">Docker</span><span class="tag">AWS EC2</span></div></dd></div>
+<div><dt>Outcome</dt><dd>The products run for clients in Singapore and international markets. This is client work, so I do not publish accuracy or volume figures or show their footage. I can talk through the design on a call.</dd></div>
+</dl>
+<div class="links"><a href="/#background">Experience in full</a></div>
+</section>
+<section class="case" id="lightyolo-sso">
+<h2>LightYolo-SSO</h2><p class="sub2">Research. Also called WSN-YOLO</p>
+<dl class="casedl">
+<div><dt>The problem</dt><dd>A wireless sensor node has very little memory and power. The usual route is to shrink an existing detector, which keeps design choices made for a bigger machine.</dd></div>
+<div><dt>What I built</dt><dd>I searched for the architecture directly with Sperm Swarm Optimization. Each candidate was scored on accuracy, FLOPs, model size and speed together, and the result was compared with compact YOLO baselines on the same dataset.</dd></div>
+<div><dt>Stack</dt><dd><div class="tags"><span class="tag">Sperm Swarm Optimization</span><span class="tag">Object detection</span><span class="tag">YOLO baselines</span></div></dd></div>
+<div><dt>Outcome</dt><dd>This is the basis of my MSc dissertation, which is submitted and waiting for examination. The results are still being updated, so I do not quote numbers here. The repository includes a Raspberry Pi results figure and a one-page summary.</dd></div>
+</dl>
+<div class="links"><a href="https://github.com/mh-masum6875/LightYolo-SSO">Code on GitHub</a></div>
+</section>
+<section class="case" id="adaptive-lightyolo-sso">
+<h2>Adaptive LightYolo-SSO</h2><p class="sub2">Research. Early-exit inference</p>
+<dl class="casedl">
+<div><dt>The problem</dt><dd>Most inputs are easy, and running the full network on them wastes energy that a sensor node does not have.</dd></div>
+<div><dt>What I built</dt><dd>I added two early exits to the LightYolo-SSO backbone so that confident samples leave early and skip the rest of the network.</dd></div>
+<div><dt>Stack</dt><dd><div class="tags"><span class="tag">Early exit</span><span class="tag">LightYolo-SSO backbone</span></div></dd></div>
+<div><dt>Outcome</dt><dd>Savings are measured in operations. Hardware tests are still to come, so I make no claim about measured energy yet.</dd></div>
+</dl>
+<div class="links"><a href="https://github.com/mh-masum6875/Adaptive-LightYolo-SSO">Code on GitHub</a></div>
+</section>
+<section class="case" id="cv-test-bench">
+<h2>CV Test Bench</h2><p class="sub2">Web app for testing vision models on video</p>
+<dl class="casedl">
+<div><dt>The problem</dt><dd>A metric table does not tell you how a detector behaves on your own footage. I wanted a way to put a model on a stream, draw a zone, set a rule and watch what it does frame by frame.</dd></div>
+<div><dt>What I built</dt><dd>A dashboard with projects and cameras. You add RTSP streams, video files or a webcam, attach a model with a zone and an alert rule, and watch the annotated feed. Rules cover presence, an object left alone, groups, an object standing still and line crossings, with dwell time, cooldown and a schedule. Alerts are saved with a snapshot and can go to a webhook. An Insights tab shows heatmaps, charts by hour and CSV export. The hosted version runs fully in your browser with open YOLO models, and the CV Lab has eight vision tasks.</dd></div>
+<div><dt>Stack</dt><dd><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">OpenCV</span><span class="tag">ONNX Runtime</span><span class="tag">SQLite</span><span class="tag">Plain JavaScript</span></div></dd></div>
+<div><dt>Outcome</dt><dd>Measured on 15 November 2026 on a Ryzen 5 4600H laptop CPU with no GPU: the motion detector takes 2.6 ms per frame, and YOLOv8n COCO exported to ONNX at 416 by 416 takes 29.6 ms on average, about 34 frames per second. These are speed figures only. There is no accuracy figure because the sample clips have no labels. The README explains how to repeat the run.</dd></div>
+</dl>
+<div class="links"><a href="/cv-test-bench/">Live demo</a><a href="/cv-test-bench/lab/">CV Lab, 8 tasks</a><a href="https://github.com/mh-masum6875/cv-test-bench">Code</a></div>
+</section>
+<section class="case" id="metatracker">
+<h2>MetaTr@cker</h2><p class="sub2">Android app</p>
+<dl class="casedl">
+<div><dt>The problem</dt><dd>Gyms were closed during the COVID-19 lockdowns, and I wanted a fitness tracker without ads.</dd></div>
+<div><dt>What I built</dt><dd>A free fitness tracker with no ads. It has BMI and FFMI calculators, tracking for weight, body fat and measurements, and custom workout plans.</dd></div>
+<div><dt>Stack</dt><dd><div class="tags"><span class="tag">Java</span><span class="tag">Firebase</span><span class="tag">Retrofit</span></div></dd></div>
+<div><dt>Outcome</dt><dd>A finished app with the code on GitHub. I have no download or user numbers to quote.</dd></div>
+</dl>
+<div class="links"><a href="https://github.com/mh-masum6875/MetaTr-cker">Code on GitHub</a></div>
+</section>
+<section class="case" id="bluetooth-robot">
+<h2>Bluetooth Robot Controller</h2><p class="sub2">Flutter app and Arduino</p>
+<dl class="casedl">
+<div><dt>The problem</dt><dd>Driving a small robot or RC car from a phone, and seeing what the board sends back.</dd></div>
+<div><dt>What I built</dt><dd>A phone app that connects to an Arduino over Bluetooth, sends drive commands and shows the data coming back. The repository includes the Arduino sketch that turns each command into motor control.</dd></div>
+<div><dt>Stack</dt><dd><div class="tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Arduino</span></div></dd></div>
+<div><dt>Outcome</dt><dd>A working hobby project, documented in the repository.</dd></div>
+</dl>
+<div class="links"><a href="https://github.com/mh-masum6875/BluetoothController">Code on GitHub</a></div>
+</section>
+<section class="cta"><h2>Want something like this?</h2><p>The same approach, measured on your footage and your hardware, is what I offer as fixed-scope projects.</p><div class="btns"><a class="btn primary" href="/hire/">See how I work</a><a class="btn" href="mailto:mhmasum6875@gmail.com?subject=Project%20enquiry">Email me</a></div></section>
+</div></main>
+<footer><div class="wrap"><span>&copy; <span id="yr">2026</span> Maidul Hasan Masum</span><span><a href="/projects/">Projects</a> &middot; <a href="/open-source/">Open source</a> &middot; <a href="/research/">Research</a> &middot; <a href="/writing/">Writing</a> &middot; <a href="/hire/">Hire me</a> &middot; <a href="https://blog.mhmasum.dev/">Blog</a> &middot; <a href="https://www.youtube.com/@easiesttech6875">YouTube</a> &middot; <a href="https://easiesttech.tech">Easiest Tech</a></span></div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
