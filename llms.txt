@@ -1,0 +1,30 @@
+# Maidul Hasan Masum
+
+> Computer vision and edge AI engineer. I build video analytics that runs on live camera feeds and research small detection models for devices with little memory and power.
+
+- Work: AI Algorithm Engineer at Graymatics, Singapore, since September 2023. Production computer vision on live camera streams.
+- Research: MSc by research at Universiti Malaya on object detection for wireless vision sensors. Thesis submitted.
+- Open source: 50 pull requests merged into 13 computer vision projects, including SAHI, Roboflow Supervision, RF-DETR, OpenCV, docTR, Ultralytics and Pillow.
+- Publications: first-author review paper in IEEE Sensors Journal (2025). Four papers published.
+- Contact: mhmasum6875@gmail.com
+
+## Pages
+
+- [Projects](https://mhmasum.dev/projects/): what I built, why, with what, and what came out of it.
+- [Open source](https://mhmasum.dev/open-source/): every merged pull request, by project, with links to GitHub.
+- [Research](https://mhmasum.dev/research/): publications and awards, with links.
+- [Writing](https://mhmasum.dev/writing/): newest posts from my blog.
+- [Hire me](https://mhmasum.dev/hire/): fixed-scope computer vision projects. Prices on request.
+
+## Code
+
+- [LightYolo-SSO](https://github.com/mh-masum6875/LightYolo-SSO): an object detector for wireless sensor nodes, with the architecture found by Sperm Swarm Optimization.
+- [Adaptive LightYolo-SSO](https://github.com/mh-masum6875/Adaptive-LightYolo-SSO): the same detector with early exits.
+- [CV Test Bench](https://github.com/mh-masum6875/cv-test-bench): a web app for testing vision models on RTSP streams and video.
+- [yolo-dataset-audit](https://github.com/mh-masum6875/yolo-dataset-audit): checks a YOLO dataset for label errors and images shared between train and val.
+
+## Elsewhere
+
+- [Vision Field Notes](https://blog.mhmasum.dev/): my blog on practical computer vision and edge AI. It has its own [llms.txt](https://blog.mhmasum.dev/llms.txt).
+- [GitHub](https://github.com/mh-masum6875)
+- [Google Scholar](https://scholar.google.com/citations?user=vjshqTUAAAAJ&hl=en)
